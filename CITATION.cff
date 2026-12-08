@@ -7,6 +7,6 @@ authors:
     affiliation: "Department of Basic Sciences and Humanities, Vignan's Institute of Engineering for Women, Visakhapatnam, India"
 version: "1.0.0"
 date-released: "2026-12-07"
-# doi: "10.5281/zenodo.XXXXXXX"   # add after Zenodo creates it
-repository-code: "https://github.com/<your-username>/<repo-name>"
+# doi: "10.5281/zenodo.24963517"   # add after Zenodo creates it
+repository-code: "https://github.com/vrsssrikanth-glitch/<nse-paper>"
 license: "MIT"                     # change if you choose another license
