@@ -1,0 +1,11 @@
+{
+  "python": "3.10.18",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "cpu_count": 4,
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "timer_resolution_s": 1e-07,
+  "run_started": "2026-11-17T09:17:21",
+  "yfinance": "0.2.66"
+}

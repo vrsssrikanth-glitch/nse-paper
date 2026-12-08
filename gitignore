@@ -1,0 +1,9 @@
+# raw market data and live logs (provider terms; large)
+data/
+runs/
+live_runs/
+results_*/
+*.tmp
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

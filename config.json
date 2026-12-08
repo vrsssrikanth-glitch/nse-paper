@@ -1,0 +1,20 @@
+{
+  "ema_short": 20,
+  "ema_long": 50,
+  "macd_fast": 12,
+  "macd_slow": 26,
+  "macd_signal": 9,
+  "rsi_period": 14,
+  "rsi_lo": 30.0,
+  "rsi_hi": 70.0,
+  "confirm_bars": 2,
+  "warmup_bars": 100,
+  "min_price": 10.0,
+  "min_avg_volume": 10000.0,
+  "max_missing_frac": 0.2,
+  "forward_windows": [
+    3,
+    6,
+    12
+  ]
+}

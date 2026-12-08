@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Real-time rule-based screening system for NSE equities"
+authors:
+  - family-names: "Vemuri"
+    given-names: "R S S Srikanth"
+    affiliation: "Department of Basic Sciences and Humanities, Vignan's Institute of Engineering for Women, Visakhapatnam, India"
+version: "1.0.0"
+date-released: "2026-12-07"
+# doi: "10.5281/zenodo.XXXXXXX"   # add after Zenodo creates it
+repository-code: "https://github.com/<your-username>/<repo-name>"
+license: "MIT"                     # change if you choose another license
