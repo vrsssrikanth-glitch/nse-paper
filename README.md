@@ -49,4 +49,4 @@ Raw 5-minute price data come from Yahoo Finance (via `yfinance`) and are **not**
 
 ## Citation
 
-See `CITATION.cff`. Archive DOI: <add the Zenodo DOI after the first release>.
+See `CITATION.cff`. Archive DOI:10.5281/zenodo.24963517.
